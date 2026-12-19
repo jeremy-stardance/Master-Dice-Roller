@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/q0akhr2fb0kv88lofnrf9xhg)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> It will be able to roll a d4, d6, d8, or d10 dice and give a random output.
+> It will be able to roll a d4, d6, d8, or d10 dice and give a random output based on which button you press.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
